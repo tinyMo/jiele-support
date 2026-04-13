@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>戒烟计时 - 技术支持</title>
+  <style>
+    :root {
+      --bg: #eef6f2;
+      --panel: rgba(255, 255, 255, 0.88);
+      --text: #17312d;
+      --muted: #5f7973;
+      --accent: #2ec866;
+      --line: rgba(23, 49, 45, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, rgba(111, 201, 233, 0.22), transparent 28%),
+        radial-gradient(circle at bottom left, rgba(46, 200, 102, 0.16), transparent 24%),
+        linear-gradient(135deg, #f8fbf7 0%, var(--bg) 100%);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--panel);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 36px 32px;
+      box-shadow: 0 18px 45px rgba(23, 49, 45, 0.12);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(32px, 6vw, 54px);
+      line-height: 1.04;
+    }
+
+    .lead {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .contact {
+      display: inline-block;
+      margin: 8px 0 28px;
+      padding: 16px 20px;
+      border-radius: 18px;
+      background: rgba(46, 200, 102, 0.12);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 20px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 22px;
+      color: var(--muted);
+      line-height: 1.9;
+      font-size: 16px;
+    }
+
+    .footer {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <p class="eyebrow">戒烟计时</p>
+      <h1>技术支持</h1>
+      <p class="lead">
+        如果你在使用过程中遇到问题，或希望反馈建议，可以通过下面的邮箱联系我们。
+      </p>
+
+      <a class="contact" href="mailto:jiele.support@icloud.com">jiele.support@icloud.com</a>
+
+      <h2>可联系内容</h2>
+      <ul>
+        <li>应用无法正常打开或运行</li>
+        <li>计时、历史记录或显示异常</li>
+        <li>功能建议与体验反馈</li>
+        <li>其他与应用使用相关的问题</li>
+      </ul>
+
+      <div class="footer">
+        <div>应用名称：戒烟计时</div>
+        <div>联系邮箱：jiele.support@icloud.com</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
